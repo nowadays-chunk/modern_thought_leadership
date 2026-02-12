@@ -13,6 +13,7 @@ export default function CorporateHome() {
                     <div className="space-x-6 text-sm font-medium text-blue-100 hidden md:block">
                         <Link href="/variances/corporate/category/technology" className="hover:text-white transition-colors">Solutions</Link>
                         <Link href="/variances/corporate/category/design" className="hover:text-white transition-colors">Research</Link>
+                        <Link href="/variances/corporate/author" className="hover:text-white transition-colors">Our Team</Link>
                         <Link href="/variances/corporate/about" className="hover:text-white transition-colors">About Us</Link>
                         <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-500 transition-colors ml-4">
                             Sign In

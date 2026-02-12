@@ -18,6 +18,8 @@ export default function NewspaperHome() {
                     <span>•</span>
                     <Link href="/variances/newspaper/about" className="hover:underline">About Us</Link>
                     <span>•</span>
+                    <Link href="/variances/newspaper/author" className="hover:underline">Staff</Link>
+                    <span>•</span>
                     <span>Established 1821</span>
                 </div>
             </header>

@@ -20,6 +20,7 @@ export default function BrutalistHome() {
                         <h3 className="font-bold text-2xl mb-4 underline decoration-4">INDEX</h3>
                         <ul className="space-y-2 font-bold uppercase">
                             <li className="hover:bg-black hover:text-white cursor-pointer px-2 transition-colors"><Link href="/variances/brutalist">→ Home</Link></li>
+                            <li className="hover:bg-black hover:text-white cursor-pointer px-2 transition-colors"><Link href="/variances/brutalist/author">→ Authors</Link></li>
                             <li className="hover:bg-black hover:text-white cursor-pointer px-2 transition-colors"><Link href="/variances/brutalist/about">→ Manifesto</Link></li>
                             <li className="hover:bg-black hover:text-white cursor-pointer px-2 transition-colors pt-4 border-t-2 border-black">→ Categories</li>
                             <li className="hover:bg-black hover:text-white cursor-pointer px-2 transition-colors"><Link href="/variances/brutalist/category/design">→ Design</Link></li>

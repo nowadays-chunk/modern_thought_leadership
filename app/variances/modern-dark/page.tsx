@@ -14,6 +14,7 @@ export default function ModernDarkHome() {
 
                     <nav className="space-y-4">
                         <Link href="/variances/modern-dark" className="block text-white font-medium hover:text-purple-400">Home</Link>
+                        <Link href="/variances/modern-dark/author" className="block text-gray-400 font-medium hover:text-purple-400">Authors</Link>
                         <Link href="/variances/modern-dark/about" className="block text-gray-400 font-medium hover:text-purple-400">About</Link>
                         <div className="pt-4 border-t border-[#2A2A30]">
                             <p className="text-xs font-bold text-gray-600 uppercase mb-4">Categories</p>

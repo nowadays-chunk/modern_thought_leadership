@@ -40,9 +40,12 @@ export default function ClassicHome() {
                 </div>
             </section>
 
-            <div className="text-center border-t border-black pt-8">
+            <div className="text-center border-t border-black pt-8 flex justify-center gap-8">
                 <Link href="/variances/classic/about" className="font-bold uppercase tracking-widest text-sm hover:underline">
                     About The Publication
+                </Link>
+                <Link href="/variances/classic/author" className="font-bold uppercase tracking-widest text-sm hover:underline">
+                    Authors Index
                 </Link>
             </div>
         </div>

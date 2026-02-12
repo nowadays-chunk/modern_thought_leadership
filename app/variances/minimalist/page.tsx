@@ -9,6 +9,7 @@ export default function MinimalistHome() {
                 <div className="flex space-x-8 text-xs font-medium uppercase tracking-widest text-gray-500">
                     <Link href="/variances/minimalist/category/design" className="hover:text-black transition-colors">Design</Link>
                     <Link href="/variances/minimalist/category/technology" className="hover:text-black transition-colors">Tech</Link>
+                    <Link href="/variances/minimalist/author" className="hover:text-black transition-colors">Authors</Link>
                     <Link href="/variances/minimalist/about" className="hover:text-black transition-colors">About</Link>
                 </div>
             </nav>

@@ -19,6 +19,7 @@ export default function CyberHome() {
                         <li className="hover:text-white cursor-pointer"><Link href="/variances/cyber-terminal/category/technology">/tech-stack</Link></li>
                         <li className="hover:text-white cursor-pointer"><Link href="/variances/cyber-terminal/category/design">/ui-ux</Link></li>
                         <li className="hover:text-white cursor-pointer"><Link href="/variances/cyber-terminal/category/security">/security</Link></li>
+                        <li className="hover:text-white cursor-pointer"><Link href="/variances/cyber-terminal/author">/users</Link></li>
                     </ul>
 
                     <h3 className="border-b border-[#00FF00] pb-2 mb-4 font-bold mt-8">./SYSTEM_STATUS</h3>

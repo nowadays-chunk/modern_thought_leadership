@@ -13,6 +13,10 @@ export default function NatureHome() {
                         Mission
                         <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#2C3E2C] transition-all group-hover:w-full"></span>
                     </Link>
+                    <Link href="/variances/nature/author" className="hover:text-[#2C3E2C] transition-colors relative group">
+                        Community
+                        <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#2C3E2C] transition-all group-hover:w-full"></span>
+                    </Link>
                     <Link href="/variances/nature/category/design" className="hover:text-[#2C3E2C] transition-colors relative group">
                         Growth
                         <span className="absolute -bottom-1 left-0 w-0 h-px bg-[#2C3E2C] transition-all group-hover:w-full"></span>

@@ -49,6 +49,7 @@ export default function CreativeHome() {
                 <h2 className="text-4xl font-bold mb-8 text-[#00FFCC]">Join the Movement</h2>
                 <div className="flex justify-center gap-6 mb-12">
                     <Link href="/variances/creative/about" className="hover:text-[#FF0080]">About</Link>
+                    <Link href="/variances/creative/author" className="hover:text-[#FF0080]">Creators</Link>
                     <Link href="#" className="hover:text-[#FF0080]">Manifesto</Link>
                     <Link href="#" className="hover:text-[#FF0080]">Contact</Link>
                 </div>

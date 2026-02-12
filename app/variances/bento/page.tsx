@@ -39,10 +39,10 @@ export default function BentoHome() {
                 </Link>
 
                 {/* Author Block - Small */}
-                <div className="md:col-span-1 md:row-span-1 bg-yellow-100 rounded-3xl p-6 flex flex-col justify-center items-center text-center hover:bg-yellow-200 transition-colors cursor-pointer">
-                    <div className="w-12 h-12 bg-yellow-400 rounded-full mb-2"></div>
+                <div className="md:col-span-1 md:row-span-1 bg-yellow-100 rounded-3xl p-6 flex flex-col justify-center items-center text-center hover:bg-yellow-200 transition-colors cursor-pointer group">
+                    <div className="w-12 h-12 bg-yellow-400 rounded-full mb-2 group-hover:scale-110 transition-transform"></div>
                     <p className="font-bold text-sm">Meet the Authors</p>
-                    <Link href={`/variances/bento/author/${articles[0].author.toLowerCase().replace(' ', '-')}`} className="text-xs text-yellow-800 hover:underline mt-1">View Profiles</Link>
+                    <Link href="/variances/bento/author" className="text-xs text-yellow-800 hover:underline mt-1 bg-yellow-400/20 px-3 py-1 rounded-full">View Directory</Link>
                 </div>
 
                 {/* Stat/Info Block - Small */}

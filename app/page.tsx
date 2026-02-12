@@ -1,78 +1,84 @@
 import Link from 'next/link';
 
 const variances = [
-  { name: 'Classic Editorial', path: 'classic', description: 'Serif typography, cream background, high readability.', color: 'bg-[#FDFBF7] text-[#1A1A1A]' },
-  { name: 'Modern Dark Tech', path: 'modern-dark', description: 'Dark mode, neon accents, sleek sans-serif.', color: 'bg-[#0F0F12] text-white' },
-  { name: 'Brutalist Bold', path: 'brutalist', description: 'High contrast, raw aesthetic, bold borders.', color: 'bg-yellow-400 text-black border-2 border-black' },
-  { name: 'Minimalist Focus', path: 'minimalist', description: 'Whitespace driven, clean, distraction-free.', color: 'bg-white text-gray-800 border border-gray-100' },
-  { name: 'Corporate Trust', path: 'corporate', description: 'Professional blue/grey palette, card layout.', color: 'bg-slate-50 text-slate-900' },
-  { name: 'Creative Vibrant', path: 'creative', description: 'Playful gradients, diagonal sections, dynamic.', color: 'bg-[#FFFDF5] text-gray-900 border-b-4 border-[#FF0080]' },
-  { name: 'Newspaper Retro', path: 'newspaper', description: 'Textured paper, multi-column layout, old-school.', color: 'bg-[#F0EAD6] text-black' },
-  { name: 'Cyber Terminal', path: 'cyber-terminal', description: 'Green-on-black, monospace, command line style.', color: 'bg-[#0C0C0C] text-[#00FF00] border border-[#00FF00]' },
-  { name: 'Nature Organic', path: 'nature', description: 'Earthy tones, rounded shapes, fluid design.', color: 'bg-[#F7F3E8] text-[#4A4036]' },
-  { name: 'Bento Grid', path: 'bento', description: 'Grid-based layout, modular, organized.', color: 'bg-[#F2F4F8] text-slate-800' },
+  { name: 'Classic Editorial', path: 'classic', description: 'Serif typography, cream background, high readability.', color: 'from-orange-200 to-amber-100' },
+  { name: 'Modern Dark Tech', path: 'modern-dark', description: 'Dark mode, neon accents, sleek sans-serif.', color: 'from-purple-900 to-indigo-900' },
+  { name: 'Brutalist Bold', path: 'brutalist', description: 'High contrast, raw aesthetic, bold borders.', color: 'from-yellow-400 to-yellow-600' },
+  { name: 'Minimalist Focus', path: 'minimalist', description: 'Whitespace driven, clean, distraction-free.', color: 'from-gray-100 to-gray-300' },
+  { name: 'Corporate Trust', path: 'corporate', description: 'Professional blue/grey palette, card layout.', color: 'from-slate-700 to-slate-900' },
+  { name: 'Creative Vibrant', path: 'creative', description: 'Playful gradients, diagonal sections, dynamic.', color: 'from-pink-500 to-rose-500' },
+  { name: 'Newspaper Retro', path: 'newspaper', description: 'Textured paper, multi-column layout, old-school.', color: 'from-stone-300 to-stone-400' },
+  { name: 'Cyber Terminal', path: 'cyber-terminal', description: 'Green-on-black, monospace, command line style.', color: 'from-green-900 to-emerald-950 text-green-400' },
+  { name: 'Nature Organic', path: 'nature', description: 'Earthy tones, rounded shapes, fluid design.', color: 'from-emerald-700 to-teal-800' },
+  { name: 'Bento Grid', path: 'bento', description: 'Grid-based layout, modular, organized.', color: 'from-blue-200 to-indigo-300' },
 ];
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gray-950 font-sans text-white">
-      <header className="py-20 px-6 text-center">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-          Design Variances
-        </h1>
-        <p className="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto mb-10">
-          One project, ten unique identities. Explore how design systems transform content perception for marketing and presentation.
-        </p>
-        <div className="flex justify-center gap-4">
-          <button className="px-8 py-3 bg-white text-black rounded-full font-bold hover:bg-gray-200 transition-colors">
-            Explore Marketing
-          </button>
-          <button className="px-8 py-3 border border-gray-700 rounded-full font-bold hover:border-white transition-colors">
-            View Presentation
-          </button>
-        </div>
-      </header>
+    <div className="min-h-screen bg-[#030014] font-sans text-white selection:bg-purple-500/30 selection:text-purple-200 relative overflow-x-hidden">
+      {/* Background Ambience */}
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-purple-500/10 rounded-full blur-[120px] animate-pulse"></div>
+        <div className="absolute top-[20%] right-[-10%] w-[30%] h-[50%] bg-blue-500/10 rounded-full blur-[100px] animate-pulse delay-1000"></div>
+        <div className="absolute bottom-[-10%] left-[20%] w-[50%] h-[40%] bg-cyan-500/10 rounded-full blur-[120px] animate-pulse delay-2000"></div>
+      </div>
 
-      <main className="max-w-7xl mx-auto px-6 pb-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-24">
+        <header className="text-center mb-32 relative">
+          <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm">
+            <span className="text-xs font-bold tracking-[0.2em] text-purple-300 uppercase">Design System Catalog</span>
+          </div>
+          <h1 className="text-6xl md:text-8xl font-bold tracking-tighter mb-8 bg-clip-text text-transparent bg-gradient-to-b from-white via-white to-white/40 drop-shadow-2xl">
+            Variance.
+          </h1>
+          <p className="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto leading-relaxed font-light">
+            Ten distinct identities. One underlying truth. <br className="hidden md:block" />
+            Explore the transformative power of <span className="text-white font-medium">CSS & Layout</span>.
+          </p>
+        </header>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {variances.map((v) => (
-            <div key={v.path} className="group block h-full relative">
-              <div className={`h-full rounded-xl overflow-hidden transition-all duration-300 transform group-hover:-translate-y-2 group-hover:shadow-2xl relative flex flex-col`}>
-                {/* Main Link Overlay */}
-                <Link href={`/variances/${v.path}`} className="absolute inset-0 z-0 text-[0px]" aria-label={`View ${v.name}`}>
-                  View {v.name}
-                </Link>
+            <div key={v.path} className="group relative h-[320px] rounded-3xl bg-white/[0.03] border border-white/10 hover:border-white/20 transition-all duration-500 hover:shadow-[0_0_50px_-12px_rgba(168,85,247,0.2)] backdrop-blur-sm overflow-hidden flex flex-col">
 
-                {/* Preview "Thumbnail" */}
-                <div className={`h-40 p-6 flex items-center justify-center ${v.color} relative z-0`}>
-                  <span className="text-2xl font-bold opacity-80">{v.name}</span>
+              {/* Gradient Background Glow on Hover */}
+              <div className={`absolute inset-0 bg-gradient-to-br ${v.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
+
+              {/* Valid Link Structure (Absolute overlay for main click) */}
+              <Link href={`/variances/${v.path}`} className="absolute inset-0 z-0 text-[0px]" aria-label={`Launch ${v.name}`}>
+                Launch
+              </Link>
+
+              <div className="p-8 flex flex-col h-full relative z-10 pointer-events-none">
+                <div className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${v.color} mb-6 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500`}>
+                  {/* Abstract Color Block */}
                 </div>
 
-                <div className="bg-gray-900 p-6 border-t border-gray-800 h-full flex flex-col relative z-0 pointer-events-none">
-                  <h3 className="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">{v.name}</h3>
-                  <p className="text-gray-400 text-sm mb-4">{v.description}</p>
+                <h2 className="text-2xl font-bold mb-3 text-white group-hover:text-purple-200 transition-colors">{v.name}</h2>
+                <p className="text-gray-400 text-sm leading-relaxed mb-6 line-clamp-2">
+                  {v.description}
+                </p>
 
-                  <div className="flex items-center justify-between mt-auto pt-4 border-t border-gray-800 relative z-10 pointer-events-auto">
-                    <div className="flex items-center text-blue-500 text-sm font-semibold">
-                      <span>Launch</span>
-                      <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                      </svg>
-                    </div>
-                    <Link href={`/variances/${v.path}/author`} className="text-gray-500 text-xs font-bold uppercase tracking-wider hover:text-white transition-colors z-20 relative">
-                      Meet the Team
-                    </Link>
+                <div className="mt-auto flex items-center justify-between pointer-events-auto">
+                  <div className="flex items-center gap-2 group/btn">
+                    <span className="text-xs font-bold uppercase tracking-widest text-white/50 group-hover:text-white transition-colors">Launch</span>
+                    <svg className="w-4 h-4 text-white/50 group-hover:text-white group-hover/btn:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
                   </div>
+                  <Link href={`/variances/${v.path}/author`} className="px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-gray-300 hover:text-white transition-all z-20 hover:scale-105 active:scale-95">
+                    Team
+                  </Link>
                 </div>
               </div>
             </div>
           ))}
         </div>
-      </main>
 
-      <footer className="py-12 border-t border-gray-900 text-center text-gray-600">
-        <p>© 2024 Modern Thought Leadership. Designed by Antigravity.</p>
-      </footer>
+        <footer className="mt-32 text-center border-t border-white/5 pt-12">
+          <p className="text-gray-500 text-sm">
+            Designed by <span className="text-white">Antigravity</span> • Built with Next.js 16 & Tailwind
+          </p>
+        </footer>
+      </div>
     </div>
   );
 }
