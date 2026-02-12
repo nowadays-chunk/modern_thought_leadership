@@ -17,7 +17,7 @@ export default function BrutalistAbout() {
                     </p>
                 </div>
                 <Link href="/variances/brutalist" className="inline-block text-2xl font-black uppercase border-b-8 border-black hover:border-yellow-400 hover:bg-black hover:text-white transition-all px-2">
-             Enter The Grid ->
+                    Enter The Grid -{'>'}
                 </Link>
             </div>
         </div>
