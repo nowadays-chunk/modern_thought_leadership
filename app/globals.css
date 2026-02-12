@@ -22,6 +22,18 @@
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-playfair), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-unifraktur: var(--font-unifraktur), serif;
+  --font-crimson: var(--font-crimson), serif;
+  --font-lora: var(--font-lora), serif;
+  --font-nunito: var(--font-nunito), sans-serif;
+  --font-poppins: var(--font-poppins), sans-serif;
+  --font-share-tech-mono: var(--font-share-tech-mono), monospace;
+  --font-lato: var(--font-lato), sans-serif;
+  --font-roboto: var(--font-roboto), sans-serif;
+  --font-archivo: var(--font-archivo), sans-serif;
+  --font-space-mono: var(--font-space-mono), monospace;
+  --font-jakarta: var(--font-jakarta), sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
