@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Nocturnal Logic - Insights from the Dark Mode",
+    description: "Deep, immersive, and sleek. Exploring the shadows of technology and the logic of modern leadership.",
+    keywords: ["dark mode design", "tech logic", "modern leadership", "immersive thoughts", "sleek insights"],
+};
 
 export default function ModernDarkHome() {
     return (

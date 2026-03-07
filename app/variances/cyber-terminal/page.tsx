@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "The Terminal - Low-Level Insights for High-Level Thinking",
+    description: "Decrypting the future of tech. Deep dives into software, systems, and the digital philosophy of tomorrow.",
+    keywords: ["cyber terminal", "tech philosophy", "software engineering", "digital future", "tech insights"],
+};
 
 export default function CyberHome() {
     return (

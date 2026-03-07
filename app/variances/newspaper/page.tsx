@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "The Daily Dispatch - Editorial Reports on Progress",
+    description: "The front page of progress. Critical analysis, editorial reports, and the stories that shape our world.",
+    keywords: ["newspaper design", "editorial reports", "market analysis", "current events", "analytical journalism"],
+};
 
 export default function NewspaperHome() {
     return (

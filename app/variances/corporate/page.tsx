@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Executive Insights - Corporate Leadership Today",
+    description: "Strategic foresight for the global executive. In-depth analysis, market trends, and corporate leadership excellence.",
+    keywords: ["corporate leadership", "business strategy", "executive insights", "market trends", "global business"],
+};
 
 export default function CorporateHome() {
     return (

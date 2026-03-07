@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Bento Thinking - Structured Insights for Big Ideas",
+    description: "Discover a new way of organizing thought. Bento Thinking provides structured insights and curated perspectives for the modern visionary.",
+    keywords: ["bento design", "structured thinking", "curated insights", "thought organization", "modern leadership"],
+};
 
 export default function BentoHome() {
     return (

@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Creative Spark - Igniting Modern Thought",
+    description: "Fueling the fire of innovation. Exploring the intersection of creativity, technology, and visionary leadership.",
+    keywords: ["creative leadership", "innovation", "tech culture", "visionary thought", "creative spark"],
+};
 
 export default function CreativeHome() {
     return (

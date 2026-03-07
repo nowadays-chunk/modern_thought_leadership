@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "The Classic Agenda - Timeless Leadership Strategies",
+    description: "Where tradition meets innovation. The Classic Agenda explores timeless leadership strategies for the modern world.",
+    keywords: ["classic leadership", "leadership strategies", "traditional wisdom", "modern business", "strategic insights"],
+};
 
 export default function ClassicHome() {
     return (

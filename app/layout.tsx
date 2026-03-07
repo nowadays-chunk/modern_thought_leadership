@@ -19,8 +19,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Modern Thought-Leadership Blog",
-  description: "A minimalist, editorial-first blog platform.",
+  title: "Modern Thought-Leadership Blog | Editorial-First Platform",
+  description: "A minimalist, editorial-first blog platform for modern thought leaders and storytellers.",
+  keywords: ["thought leadership", "editorial blog", "minimalist design", "modern blog", "Next.js blog", "content strategy"],
 };
 
 export default function RootLayout({

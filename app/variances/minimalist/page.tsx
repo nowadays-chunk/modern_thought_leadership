@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Quiet Focus - Minimalist Mindset & Leadership",
+    description: "Clarity in the noise. Exploring minimalist principles for effective leadership and a more focused life.",
+    keywords: ["minimalism", "leadership", "focus", "clarity", "mindful leadership", "minimalist mindset"],
+};
 
 export default function MinimalistHome() {
     return (

@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Grounded Growth - Nature-Inspired Leadership",
+    description: "Rooted in simplicity, growing with purpose. Lessons from the natural world for modern thought leaders.",
+    keywords: ["nature-inspired", "leadership growth", "sustainability", "organic growth", "grounded leadership"],
+};
 
 export default function NatureHome() {
     return (

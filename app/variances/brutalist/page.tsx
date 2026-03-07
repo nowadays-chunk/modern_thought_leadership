@@ -1,5 +1,12 @@
 import Link from 'next/link';
 import { articles } from '../../../lib/dummy-data';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Raw Truths - Brutalist Perspectives on Leadership",
+    description: "Unfiltered, uncompromising, and essential. Raw Truths delivers brutalist perspectives on leadership, tech, and the future.",
+    keywords: ["brutalist design", "unfiltered leadership", "raw truth", "modern philosophy", "minimalist leadership"],
+};
 
 export default function BrutalistHome() {
     return (
